@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0a0a1a;
+  --cyan-accent: #64ffda;
+  --purple-accent: #a78bfa;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--navy);
+  color: #e2e8f0;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--navy);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 255, 218, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 255, 218, 0.4);
+}
+
+/* Selection */
+::selection {
+  background: rgba(100, 255, 218, 0.2);
+  color: var(--cyan-accent);
+}
+
+@layer utilities {
+  .text-cyan-accent {
+    color: var(--cyan-accent);
+  }
+  .border-cyan-accent {
+    border-color: var(--cyan-accent);
+  }
+  .bg-cyan-accent {
+    background-color: var(--cyan-accent);
+  }
+  .text-purple-accent {
+    color: var(--purple-accent);
+  }
+}
